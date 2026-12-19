@@ -59,7 +59,7 @@ int main()
                 double a, b, c_;
                 cout << "Enter sides A, B, C: ";
                 cin >> a >> b >> c_;
-                myShape.push_back(new Triangle(a, b, c));
+                myShape.push_back(new Triangle(a, b, c_));
             }
             else
                 cout << "Invalid shape choice!" << endl;
